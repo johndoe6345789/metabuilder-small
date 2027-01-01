@@ -14,7 +14,7 @@
     "test:integration": "playwright test integration.spec.ts --reporter=list"
   },
   "dependencies": {
-    "express": "^4.18.2",
+    "express": "^4.22.3",
     "cors": "^2.8.5",
     "body-parser": "^2.4.0",
     "uuid": "^14.0.0"
